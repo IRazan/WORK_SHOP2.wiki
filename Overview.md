@@ -6,5 +6,15 @@ A memory game website aims to provide an entertaining and engaging experience fo
 The website may also have additional features such as counting the best score leaderboards, where users can compete against each other to achieve the highest score. Ultimately, a memory game website aims to provide a fun and challenging experience.
 
 
-[screen shot]
+[screenshot]
+
+
+
+### Features:
+1. Create an account
+2. Themes: icons🚗, number🔢 
+3. Preview: show, not show
+4. Grid size
+5. Count the highest score
+
 
